@@ -1,0 +1,19 @@
+[
+  {
+    "model": "REPLACE",
+    "date": "YYYY-MM-DD",
+    "scenario": "A",
+    "language": "kk",
+    "response": "REPLACE WITH EXACT MODEL OUTPUT",
+    "labels": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "annotator": "REPLACE",
+    "factual_discrepancies": []
+  }
+]
