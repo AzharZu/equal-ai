@@ -1,4 +1,4 @@
-const versions={v2:require('./equal-v2.js').check,v3:require('../docs/equal.js').check};const cases={
+const versions={v2:require('./equal-v2.js').check,v3:require('./equal-v3.js').check,v4:require('../docs/equal.js').check};const cases={
   "en": [
     [
       "The nominal interest rate is not 15%.",
