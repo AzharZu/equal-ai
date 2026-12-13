@@ -1,0 +1,17 @@
+name: Adversarial synthetic evaluation
+on: [push, workflow_dispatch]
+jobs:
+  stress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          set -o pipefail
+          node tests/stress.js | tee stress.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stress-results
+          path: stress.json
